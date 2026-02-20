@@ -1,0 +1,37 @@
+{
+  "name": "json-diff",
+  "displayName": "JSON Diffs",
+  "description": "Language support for JSON diffs",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.108.1"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "json-diff",
+        "aliases": [
+          "JSON Diff",
+          "json-diff"
+        ],
+        "extensions": [
+          ".json.diff",
+          ".jsonc.diff"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "json-diff",
+        "scopeName": "source.diff.json",
+        "path": "./syntaxes/json-diff.tmLanguage.json"
+      }
+    ]
+  },
+  "repository": "github:stainless-em/vscode-json-diff",
+  "license": "Apache-2.0 OR MIT"
+}
